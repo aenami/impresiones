@@ -466,14 +466,14 @@ button:focus-visible { outline: 2px solid #202124; outline-offset: 2px; }
   .receipt--command .receipt__order span,
   .receipt--command > p,
   .receipt--command .product-row span,
-  .receipt--command .receipt__footer p { -webkit-text-stroke: .15px #000; }
+  .receipt--command .receipt__footer p { -webkit-text-stroke: .08px #000; }
   .receipt--command .receipt__order > strong,
   .receipt--command .receipt__order > span { -webkit-text-stroke: .23px #000; }
   .receipt--command .receipt__date {
     justify-content: center;
     gap: 9px;
     font-size: 12px;
-    -webkit-text-stroke: .22px #000;
+    -webkit-text-stroke: .08px #000;
   }
   .receipt--command .receipt__identity-label { -webkit-text-stroke: .25px #000; }
   .receipt--command .receipt__identity-value { font-size: 11px; }
@@ -489,9 +489,9 @@ button:focus-visible { outline: 2px solid #202124; outline-offset: 2px; }
   }
 
   .receipt--command {
-    font-weight: 600;
+    font-weight: 500;
     line-height: 1.12;
-    -webkit-text-stroke: .16px #000;
+    -webkit-text-stroke: .08px #000;
   }
 
   .receipt--command .receipt__business {
@@ -506,8 +506,8 @@ button:focus-visible { outline: 2px solid #202124; outline-offset: 2px; }
   }
 
   .receipt--command .receipt__business p {
-    font-weight: 600;
-    -webkit-text-stroke: .18px #000;
+    font-weight: 500;
+    -webkit-text-stroke: .08px #000;
   }
 
   .receipt--command .receipt__order {
@@ -528,7 +528,7 @@ button:focus-visible { outline: 2px solid #202124; outline-offset: 2px; }
   }
 
   .receipt--command .receipt__identity-value { font-size: 12px; }
-  .receipt--command .receipt__note span { display: block; font-weight: 700; }
+  .receipt--command .receipt__note span { display: block; font-weight: 500; }
   .receipt--command .section-title { padding-block: 3px; font-size: 12px; }
 
   .receipt--command .product-row {
